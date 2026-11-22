@@ -1,9 +1,5 @@
 use crate::{banking::Banking, timer};
-use std::path::PathBuf;
-mod bios;
-mod game;
 mod helper;
-mod save;
 mod test;
 
 pub struct Mmu {
@@ -14,11 +10,8 @@ pub struct Mmu {
     vram: [u8; 8192],
     oam: [u8; 160],
     banking: Banking,
-    game_path: PathBuf,
     bios: Vec<u8>,
     bios_enable: bool,
-    bios_path: PathBuf,
-    save_path: PathBuf,
 }
 
 impl Mmu {
@@ -31,11 +24,8 @@ impl Mmu {
             vram: [0; 8192],
             oam: [0; 160],
             banking: Banking::new(),
-            game_path: PathBuf::new(),
             bios: Vec::new(),
             bios_enable: false,
-            bios_path: PathBuf::new(),
-            save_path: PathBuf::new(),
         }
     }
 

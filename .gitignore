@@ -3,3 +3,6 @@
 /docs/*.gb
 /docs/roadmap.md
 /docs/*.txt
+src\core\mmu\game.rs
+src\core\mmu\save.rs
+src\core\mmu\bios.rs
