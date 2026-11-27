@@ -36,7 +36,7 @@ impl Emu {
 impl eframe::App for Emu {
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
         ui.vertical(|ui| {
-            ui.add_space(8.0);
+            //ui.add_space(8.0);
             ui.horizontal(|ui| {
                 ui.add_space(12.0);
 

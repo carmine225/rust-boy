@@ -8,7 +8,7 @@ pub struct OamEntry {
     flags: flags::Flags,
 }
 impl OamEntry {
-    pub fn new(oam_raw: &[u8], index_obj: usize) -> Self {
+    pub fn read(oam_raw: &[u8], index_obj: usize) -> Self {
         let base = index_obj * 4;
         OamEntry {
             y: oam_raw[base],

@@ -1,5 +1,6 @@
 use crate::{banking::Banking, timer};
 mod helper;
+mod ppu_rw;
 mod test;
 
 pub struct Mmu {
