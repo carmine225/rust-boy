@@ -16,7 +16,7 @@ Rust-Boy is a cycle-accurate Game Boy emulator that prioritizes hardware accurac
 
 ## Development Status
 
-**Pre-Alpha** - Currently in active development with focus on core CPU and opcode implementation. PPU and APU integration planned for upcoming releases.
+**Pre-Alpha** - Currently in active development with focus on ppu. full banking integration and APU integration planned for upcoming releases.
 
 ## Supported Platforms
 
@@ -38,8 +38,8 @@ cargo build --release
 - ✅ mmu memory
 - ✅ banking module: mb1
 - ✅ banking module: mb2 
-- ⏳ banking module: mb3
-- ⏳ banking module: mb5 
+- ✅ banking module: mb3
+- ✅ banking module: mb5 
 - ⏳ banking module: mb6
 - ⏳ banking module: mb7
 - ⏳ banking module: huc1
